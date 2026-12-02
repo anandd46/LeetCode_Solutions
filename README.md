@@ -36,6 +36,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anandd46/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anandd46/LeetCode_Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anandd46/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -61,6 +62,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anandd46/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anandd46/LeetCode_Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anandd46/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -68,12 +70,14 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anandd46/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anandd46/LeetCode_Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anandd46/LeetCode_Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anandd46/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anandd46/LeetCode_Solutions/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/anandd46/LeetCode_Solutions/tree/master/2076-process-restricted-friend-requests) |
@@ -101,6 +105,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anandd46/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anandd46/LeetCode_Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -136,6 +141,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anandd46/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anandd46/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/anandd46/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
@@ -144,6 +150,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anandd46/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/anandd46/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/anandd46/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anandd46/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
