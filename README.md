@@ -45,6 +45,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anandd46/LeetCode_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/anandd46/LeetCode_Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/anandd46/LeetCode_Solutions/tree/master/1882-process-tasks-using-servers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/anandd46/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anandd46/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anandd46/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -68,6 +69,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anandd46/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/anandd46/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anandd46/LeetCode_Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/anandd46/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anandd46/LeetCode_Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -123,6 +125,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anandd46/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/anandd46/LeetCode_Solutions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/anandd46/LeetCode_Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -263,6 +266,18 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anandd46/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anandd46/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
 
 ---
