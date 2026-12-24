@@ -27,6 +27,7 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anandd46/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/anandd46/LeetCode_Solutions/tree/master/0507-perfect-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anandd46/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anandd46/LeetCode_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -310,6 +311,10 @@ This workspace is dedicated to tracking my progress in algorithmic problem-solvi
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/anandd46/LeetCode_Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anandd46/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 ---
